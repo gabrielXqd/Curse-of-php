@@ -7,16 +7,18 @@ header("Access-Control-Allow-Headers: Content-Type");
 require_once "db.php";
 require_once "uid.php";
 
+$id = gerarUuid();
+
 $method = $_SERVER["REQUEST_METHOD"];
 if ($method == "POST") {
     $data = json_decode(file_get_contents("php://input"), true);
    if (
-    !empty($data["nome"]) &&
-    !empty($data["email"]) &&
-    !empty($data["senha"]) &&
-    !empty($data["telefone"]) &&
-    !empty($data["endereco"]) &&
-    !empty($data["estado"]) &&
+    !empty($data["nome"])&&
+    !empty($data["email"])&&
+    !empty($data["senha"])&&
+    !empty($data["telefone"])&&
+    !empty($data["endereco"])&&
+    !empty($data["estado"])&&
     !empty($data["data_nascimento"])
 )
     
