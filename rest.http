@@ -1,0 +1,13 @@
+### Criar cliente metodo POST
+POST http://localhost/Curse/sistem.php
+Content-Type: application/json
+
+{
+    "nome": "João victor",
+    "email": "jdao.toddaxr@example.com",
+    "senha": "Luanovad21$,
+    "telefone": "31985538709",
+    "endereco": "Rua A, 123",
+    "estado": "SP",
+    "data_nascimento": "1990-01-01"
+}
